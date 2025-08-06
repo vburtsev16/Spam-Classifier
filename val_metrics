@@ -1,0 +1,65 @@
+0%|          | 0/9 [00:00<?, ?it/s]/tmp/ipython-input-102-4043749435.py:63: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  auc = np.trapz(np.array(tpr_list), np.array(fpr_list))
+ 11%|█         | 1/9 [00:31<04:13, 31.74s/it]train loss: 0.3037067851357052
+train accuracy: 0.8903071400079776
+Validation accuracy: 93.1899641577061
+Validation precision: 0.9621848739495799
+Validation recall: 0.9581589958158996
+Validation f1-score: 0.960167714884696
+Validation roc-auc: 1.0
+ 22%|██▏       | 2/9 [01:02<03:37, 31.05s/it]train loss: 0.10705833021813456
+train accuracy: 0.9631033107299561
+Validation accuracy: 95.51971326164875
+Validation precision: 0.9613034623217923
+Validation recall: 0.9874476987447699
+Validation f1-score: 0.9742002063983488
+Validation roc-auc: 1.0
+ 33%|███▎      | 3/9 [01:33<03:07, 31.28s/it]train loss: 0.052305184753495965
+train accuracy: 0.9846429996011169
+Validation accuracy: 97.4910394265233
+Validation precision: 0.989451476793249
+Validation recall: 0.9811715481171548
+Validation f1-score: 0.9852941176470589
+Validation roc-auc: 1.0
+ 44%|████▍     | 4/9 [02:04<02:34, 30.96s/it]train loss: 0.030173524111204192
+train accuracy: 0.9918228958915037
+Validation accuracy: 96.415770609319
+Validation precision: 0.9893162393162394
+Validation recall: 0.9686192468619247
+Validation f1-score: 0.9788583509513743
+Validation roc-auc: 1.0
+ 56%|█████▌    | 5/9 [02:34<02:02, 30.58s/it]train loss: 0.06188415222977968
+train accuracy: 0.9890307140007978
+Validation accuracy: 96.95340501792114
+Validation precision: 0.9713701431492843
+Validation recall: 0.9937238493723849
+Validation f1-score: 0.982419855222337
+Validation roc-auc: 1.0
+ 67%|██████▋   | 6/9 [03:03<01:30, 30.24s/it]train loss: 0.1109238720980171
+train accuracy: 0.9818508177104108
+Validation accuracy: 96.05734767025089
+Validation precision: 0.9830508474576272
+Validation recall: 0.9707112970711297
+Validation f1-score: 0.976842105263158
+Validation roc-auc: 1.0
+ 78%|███████▊  | 7/9 [03:33<01:00, 30.01s/it]train loss: 0.17645260012398598
+train accuracy: 0.932189868368568
+Validation accuracy: 95.6989247311828
+Validation precision: 0.9829787234042553
+Validation recall: 0.9665271966527197
+Validation f1-score: 0.9746835443037974
+Validation roc-auc: 1.0
+ 89%|████████▉ | 8/9 [04:03<00:30, 30.00s/it]train loss: 0.20305587842281853
+train accuracy: 0.9708815317112086
+Validation accuracy: 95.51971326164875
+Validation precision: 0.9768421052631578
+Validation recall: 0.9707112970711297
+Validation f1-score: 0.9737670514165793
+Validation roc-auc: 1.0
+100%|██████████| 9/9 [04:32<00:00, 30.31s/it]train loss: 0.203563299715091
+train accuracy: 0.9609094535301157
+Validation accuracy: 93.9068100358423
+Validation precision: 0.9530612244897959
+Validation recall: 0.9769874476987448
+Validation f1-score: 0.9648760330578513
+Validation roc-auc: 1.0
